@@ -32,42 +32,42 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-01 by Hungary customs exchange rates — 32 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-12-01 by Hungary customs exchange rates — 32 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | HUF | customs | 228.78 |
-| BRL | HUF | customs | 64.74 |
-| CAD | HUF | customs | 231.64 |
-| CHF | HUF | customs | 394.77 |
-| CNY | HUF | customs | 48.76 |
-| CZK | HUF | customs | 15.04 |
-| DKK | HUF | customs | 48.87 |
-| EUR | HUF | customs | 365.28 |
-| GBP | HUF | customs | 436.24 |
-| HKD | HUF | customs | 41.48 |
-| IDR | HUF | customs | 0.0181 |
-| ILS | HUF | customs | 105.28 |
-| INR | HUF | customs | 3.44 |
-| ISK | HUF | customs | 2.68 |
-| JPY | HUF | customs | 2.0582 |
-| KRW | HUF | customs | 0.2458 |
-| MXN | HUF | customs | 17.59 |
-| MYR | HUF | customs | 79.79 |
-| NOK | HUF | customs | 34.72 |
-| NZD | HUF | customs | 185.13 |
-| PHP | HUF | customs | 5.13 |
-| PLN | HUF | customs | 83.71 |
-| RON | HUF | customs | 68.54 |
-| RSD | HUF | customs | 3.11 |
-| RUB | HUF | customs | 3.96 |
-| SEK | HUF | customs | 32.86 |
-| SGD | HUF | customs | 254.72 |
-| THB | HUF | customs | 9.68 |
-| TRY | HUF | customs | 6.56 |
-| UAH | HUF | customs | 7.23 |
-| USD | HUF | customs | 325.53 |
-| ZAR | HUF | customs | 19.83 |
+| AUD | HUF | customs | 225.36 |
+| BRL | HUF | customs | 57.95 |
+| CAD | HUF | customs | 233.91 |
+| CHF | HUF | customs | 397.84 |
+| CNY | HUF | customs | 50.24 |
+| CZK | HUF | customs | 15.06 |
+| DKK | HUF | customs | 49.17 |
+| EUR | HUF | customs | 367.54 |
+| GBP | HUF | customs | 441.04 |
+| HKD | HUF | customs | 42.68 |
+| IDR | HUF | customs | 0.0184 |
+| ILS | HUF | customs | 103.09 |
+| INR | HUF | customs | 3.58 |
+| ISK | HUF | customs | 2.69 |
+| JPY | HUF | customs | 2.1027 |
+| KRW | HUF | customs | 0.2514 |
+| MXN | HUF | customs | 18.1 |
+| MYR | HUF | customs | 81.36 |
+| NOK | HUF | customs | 34.56 |
+| NZD | HUF | customs | 183.97 |
+| PHP | HUF | customs | 5.26 |
+| PLN | HUF | customs | 83.36 |
+| RON | HUF | customs | 68.7 |
+| RSD | HUF | customs | 3.12 |
+| RUB | HUF | customs | 4.06 |
+| SEK | HUF | customs | 32.98 |
+| SGD | HUF | customs | 259.68 |
+| THB | HUF | customs | 9.86 |
+| TRY | HUF | customs | 6.64 |
+| UAH | HUF | customs | 7.4 |
+| USD | HUF | customs | 334.86 |
+| ZAR | HUF | customs | 19.62 |
 
 </details>
 
